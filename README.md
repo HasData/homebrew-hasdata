@@ -38,6 +38,6 @@ brew upgrade hasdata
 ## Links
 
 - [HasData CLI source](https://github.com/HasData/hasdata-cli)
-- [HasData documentation](https://docs.hasdata.com)
-- [API catalog](https://hasdata.com/apis)
-- [Dashboard & API key](https://app.hasdata.com)
+- [HasData documentation](https://docs.hasdata.com?utm_source=github&utm_medium=syndication&utm_campaign=cli&utm_content=homebrew-hasdata-readme)
+- [API catalog](https://hasdata.com/apis?utm_source=github&utm_medium=syndication&utm_campaign=cli&utm_content=homebrew-hasdata-readme)
+- [Dashboard & API key](https://app.hasdata.com?utm_source=github&utm_medium=syndication&utm_campaign=cli&utm_content=homebrew-hasdata-readme)

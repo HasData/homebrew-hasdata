@@ -1,5 +1,9 @@
 # homebrew-hasdata
 
+The CLI calls the [HasData APIs](https://hasdata.com/apis/?utm_source=github&utm_medium=syndication&utm_campaign=homebrew-hasdata).
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=homebrew-hasdata) | [API documentation](https://docs.hasdata.com/introduction?utm_source=github&utm_medium=syndication&utm_campaign=homebrew-hasdata)
+
 Homebrew tap for the [HasData CLI](https://github.com/HasData/hasdata-cli) is a single-binary CLI for every HasData API: Google SERP, web scraping, Amazon, Zillow, Google Maps, and more.
 
 ## Install

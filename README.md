@@ -9,6 +9,10 @@ brew tap HasData/hasdata
 brew install hasdata
 ```
 
+HasData is a web scraping API for high-volume structured data, with [ready APIs for more than 30 sources](https://hasdata.com/apis/?utm_source=github&utm_medium=syndication&utm_campaign=cli&utm_content=homebrew-hasdata-readme-link) under one key. The CLI exposes each of them as a subcommand and reads your key from `HASDATA_API_KEY`.
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=cli&utm_content=homebrew-hasdata-readme-link) · [CLI documentation](https://docs.hasdata.com/cli?utm_source=github&utm_medium=syndication&utm_campaign=cli&utm_content=homebrew-hasdata-readme-link)
+
 ## Usage
 
 ```bash

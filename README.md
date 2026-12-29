@@ -1,6 +1,6 @@
 # homebrew-hasdata
 
-Homebrew tap for the [HasData CLI](https://github.com/HasData/hasdata-cli) is a single-binary CLI for every HasData API: Google SERP, web scraping, Amazon, Zillow, Google Maps, and more.
+Homebrew tap for the [HasData CLI](https://github.com/HasData/hasdata-cli), a single-binary CLI for every HasData API: Google SERP, web scraping, Amazon, Zillow, Google Maps, and more.
 
 ## Install
 
@@ -21,11 +21,11 @@ export HASDATA_API_KEY=xxx
 # Google SERP
 hasdata google-serp --q "best espresso machine 2026" --pretty
 
-# Web scraping with AI extraction
+# Web scraping to Markdown
 hasdata web-scraping --url "https://news.ycombinator.com" --output-format markdown
 
 # Amazon product
-hasdata amazon-product --asin B08N5WRWNW --pretty
+hasdata amazon-product --asin B0D1XD1ZV3 --pretty
 
 # Zillow listings
 hasdata zillow-listing --keyword "Austin, TX" --type forSale --price-min 400000

@@ -29,15 +29,8 @@ class Hasdata < Formula
 
   def install
     bin.install "hasdata"
-  end
-
-  def post_install
-    system "#{bin}/hasdata", "completion", "bash",
-           "--output", "#{bash_completion}/hasdata" rescue nil
-    system "#{bin}/hasdata", "completion", "zsh",
-           "--output", "#{zsh_completion}/_hasdata" rescue nil
-    system "#{bin}/hasdata", "completion", "fish",
-           "--output", "#{fish_completion}/hasdata.fish" rescue nil
+    # `hasdata completion <shell>` prints the script to stdout; Homebrew writes it to each shell's completion folder
+    generate_completions_from_executable(bin/"hasdata", "completion")
   end
 
   test do
